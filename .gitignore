@@ -1,0 +1,9 @@
+.DS_Store
+.idea/
+*.twb
+*.twbx
+*.csv
+*.xlsx
+*.xls
+__pycache__/
+*.pyc
